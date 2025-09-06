@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To-Do App — Class 6</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>To-Do List</h1>
+
+      <!-- Form -->
+      <form class="todo-form" id="todo-form" aria-label="Add new todo">
+        <label for="todo-input" class="visually-hidden">New task</label>
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Add a new task..."
+          autocomplete="off"
+        />
+        <button type="submit" id="add-btn">Add</button>
+      </form>
+
+      <!-- Controls -->
+      <div class="controls">
+        <button id="clear-completed">Clear completed</button>
+        <button id="clear-all">Clear all</button>
+      </div>
+
+      <!-- List -->
+      <ul
+        class="todo-list"
+        id="todo-list"
+        aria-live="polite"
+        aria-label="Todo items"
+      ></ul>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
